@@ -1,0 +1,53 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-19 13:25:24.947587",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "agenda",
+  "subject",
+  "decision_expected"
+ ],
+ "fields": [
+  {
+   "fieldname": "agenda",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Agenda",
+   "options": "Meeting Agenda",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "agenda.subject",
+   "fieldname": "subject",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Subject"
+  },
+  {
+   "default": "0",
+   "fetch_from": "agenda.decision_expected",
+   "fieldname": "decision_expected",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Decision Expected",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-19 14:39:55.153603",
+ "modified_by": "Administrator",
+ "module": "Service Board",
+ "name": "Meeting Agenda Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
