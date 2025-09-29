@@ -454,14 +454,14 @@
    "label": "Process Type",
    "oldfieldname": "project_type",
    "oldfieldtype": "Data",
-   "options": "Project Type"
+   "options": "Process Type"
   }
  ],
  "icon": "fa fa-puzzle-piece",
  "index_web_pages_for_search": 1,
  "links": [],
  "max_attachments": 4,
- "modified": "2025-09-29 22:19:22.937762",
+ "modified": "2025-09-30 01:24:25.347628",
  "modified_by": "Administrator",
  "module": "Ncais",
  "name": "Process",

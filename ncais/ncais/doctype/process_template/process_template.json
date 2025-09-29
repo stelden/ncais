@@ -9,7 +9,7 @@
  "field_order": [
   "process_type",
   "disabled",
-  "tasks"
+  "vectors"
  ],
  "fields": [
   {
@@ -17,7 +17,7 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Process Type",
-   "options": "Project Type"
+   "options": "Process Type"
   },
   {
    "default": "0",
@@ -26,15 +26,15 @@
    "label": "Disabled"
   },
   {
-   "fieldname": "tasks",
+   "fieldname": "vectors",
    "fieldtype": "Table",
-   "label": "Tasks",
-   "options": "Project Template Task",
+   "label": "Vectors",
+   "options": "Process Template Vector",
    "reqd": 1
   }
  ],
  "links": [],
- "modified": "2025-09-29 22:20:48.807908",
+ "modified": "2025-09-30 01:26:20.786504",
  "modified_by": "Administrator",
  "module": "Ncais",
  "name": "Process Template",
