@@ -16,7 +16,7 @@
   "percent_complete_method",
   "percent_complete",
   "column_break_5",
-  "project_template",
+  "process_template",
   "expected_start_date",
   "expected_end_date",
   "priority",
@@ -114,14 +114,6 @@
   {
    "fieldname": "column_break_5",
    "fieldtype": "Column Break"
-  },
-  {
-   "allow_in_quick_entry": 1,
-   "fieldname": "project_template",
-   "fieldtype": "Link",
-   "label": "From Template",
-   "options": "Project Template",
-   "set_only_once": 1
   },
   {
    "bold": 1,
@@ -455,13 +447,21 @@
    "oldfieldname": "project_type",
    "oldfieldtype": "Data",
    "options": "Process Type"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "process_template",
+   "fieldtype": "Link",
+   "label": "From Template",
+   "options": "Process Template",
+   "set_only_once": 1
   }
  ],
  "icon": "fa fa-puzzle-piece",
  "index_web_pages_for_search": 1,
  "links": [],
  "max_attachments": 4,
- "modified": "2025-09-30 01:24:25.347628",
+ "modified": "2025-09-30 01:45:19.528229",
  "modified_by": "Administrator",
  "module": "Ncais",
  "name": "Process",
