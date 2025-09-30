@@ -1,0 +1,210 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-09-10 11:08:15.165935",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_sj7a",
+  "naming_series",
+  "scheduled_date",
+  "scheduled_end",
+  "organizer",
+  "committee",
+  "column_break_feks",
+  "title",
+  "scheduled_start",
+  "meeting_type",
+  "secretary",
+  "participants_and_content_tab",
+  "attendees",
+  "invitees",
+  "agenda",
+  "documents",
+  "decisions",
+  "actions",
+  "governance_and_tracking_tab",
+  "invitation_status",
+  "sensitivity",
+  "column_break_wgbn",
+  "status",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_sj7a",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "MTG-.YY.-.MM.-.####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "scheduled_date",
+   "fieldtype": "Date",
+   "label": "Scheduled Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "scheduled_end",
+   "fieldtype": "Time",
+   "label": "Scheduled End"
+  },
+  {
+   "fieldname": "organizer",
+   "fieldtype": "Link",
+   "label": "Organizer",
+   "options": "Service Board Member"
+  },
+  {
+   "depends_on": "eval: doc.meeting_type == \"Committee\"",
+   "fieldname": "committee",
+   "fieldtype": "Link",
+   "label": "Committee",
+   "options": "Department"
+  },
+  {
+   "fieldname": "column_break_feks",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "scheduled_start",
+   "fieldtype": "Time",
+   "label": "Scheduled Start",
+   "reqd": 1
+  },
+  {
+   "fieldname": "meeting_type",
+   "fieldtype": "Select",
+   "label": "Meeting Type",
+   "options": "Board\nCommittee\nProject\nAd-hoc"
+  },
+  {
+   "fieldname": "secretary",
+   "fieldtype": "Link",
+   "label": "Secretary",
+   "options": "Service Board Member"
+  },
+  {
+   "fieldname": "participants_and_content_tab",
+   "fieldtype": "Tab Break",
+   "label": "Participants and Content"
+  },
+  {
+   "fieldname": "attendees",
+   "fieldtype": "Table",
+   "label": "Attendees ",
+   "options": "Meeting Attendee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "invitees",
+   "fieldtype": "Table",
+   "label": "Invitees",
+   "options": "Meeting Invitee"
+  },
+  {
+   "fieldname": "agenda",
+   "fieldtype": "Table",
+   "label": "Agenda",
+   "options": "Meeting Agenda Item"
+  },
+  {
+   "fieldname": "documents",
+   "fieldtype": "Table",
+   "label": "Documents",
+   "options": "Meeting Document"
+  },
+  {
+   "fieldname": "decisions",
+   "fieldtype": "Table",
+   "label": "Decisions",
+   "options": "Meeting Decision"
+  },
+  {
+   "fieldname": "actions",
+   "fieldtype": "Table",
+   "label": "Actions",
+   "options": "Meeting Action"
+  },
+  {
+   "fieldname": "governance_and_tracking_tab",
+   "fieldtype": "Tab Break",
+   "label": "Governance and Tracking"
+  },
+  {
+   "fieldname": "invitation_status",
+   "fieldtype": "Select",
+   "label": "Invitation Status",
+   "options": "Draft\nSent\nAccepted\nPartially Accepted"
+  },
+  {
+   "fieldname": "sensitivity",
+   "fieldtype": "Select",
+   "label": "Sensitivity",
+   "options": "Public\nInternal\nConfidential\nIn-camera"
+  },
+  {
+   "fieldname": "column_break_wgbn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nScheduled\nIn Progress\nConcluded\nCancelled"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Meeting",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-30 13:54:00.804079",
+ "modified_by": "Administrator",
+ "module": "Ncais",
+ "name": "Meeting",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}
