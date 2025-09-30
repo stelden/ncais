@@ -48,7 +48,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-09-30 09:33:00.941507",
+ "modified": "2025-09-30 10:26:47.681265",
  "modified_by": "Administrator",
  "module": "Service Board",
  "name": "Meeting Invitation",
@@ -65,6 +65,7 @@
    "report": 1,
    "role": "System Manager",
    "share": 1,
+   "submit": 1,
    "write": 1
   }
  ],
